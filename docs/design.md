@@ -66,8 +66,8 @@ seatNumber,category,price,reserved,customerName
 ```
 For example:
 ```text
-1A, Premium,25.0,true,Alex
-3C, Standard,18.0,true,Jordan
+1A,Premium,25.0,true,Alex
+3C,Standard,18.0,true,Jordan
 ```
 Whenever the program starts, it reads `data/reservations.txt` to restore any saved seats. Every time a seat is reserved or canceled, the program rewrites the file so it stays updated.
 

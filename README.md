@@ -54,3 +54,6 @@ Reservations are stored in data/reservations.txt as comma-separated values, with
 
 * Course Lecture Notes & Examples — Graphical User Interface (https://d-khan.github.io/cisc-courses/java/lectures/gui/)
 * Course Lecture Notes & Examples — Foundations of Concurrency (https://d-khan.github.io/cisc-courses/java/lectures/foundation-of-concurrency/)
+* Bro Code — Java Full Course for free (https://www.youtube.com/watch?v=xTtL8E4LzTQ)
+* W3Schools — Java Tutorial (https://www.w3schools.com/java/)
+  
